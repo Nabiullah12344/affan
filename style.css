@@ -1,0 +1,843 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+body {
+    padding: 46px 100px;
+
+}
+
+.contanier {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 70px;
+}
+
+.logo {
+    /* margin-left: 200px; */
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.link ul {
+    display: flex;
+    gap: 20px;
+    /* margin-right: 200px; */
+    /* margin-top: 30px; */
+    align-items: center;
+}
+
+.link button {
+    border: 1px solid black;
+    background-color: transparent;
+    /* width: 150px; */
+    /* padding: 10px; */
+    /* height: 30px; */
+    color: black;
+    border-radius: 5px;
+    padding: 15px 30px;
+}
+
+.link li {
+    list-style: none;
+}
+
+.link a {
+    text-decoration: none;
+    color: black;
+}
+
+.main-content {
+    display: flex;
+    gap: 70px;
+    /* margin-left: 200px; */
+    /* margin-top: 50px; */
+    justify-content: space-between;
+    align-items: center;
+    /* justify-content: center; */
+}
+
+.main-content p {
+    margin-top: 20px;
+    color: gray;
+}
+
+.main-content h1 {
+    font-size: 60px;
+}
+
+.main-content button {
+    margin-top: 20px;
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    width: 150px;
+    height: 50px;
+    border-radius: 9px;
+    /* padding:35px 20px ; */
+}
+
+.right-img img {
+    /* margin-left: 70px; */
+    color: gray;
+}
+
+.nabiullah .imgs {
+    display: flex;
+    gap: 50px;
+    /* margin-left: 200px; */
+    margin-top: 30px;
+    color: gray;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hubs {
+    /* color: gray; */
+    filter: grayscale(1);
+}
+
+.shyan .botom-content {
+    display: flex;
+    padding-top: 80px;
+    gap: 140px;
+    /* color: gray; */
+}
+
+.shyan p {
+    color: gray;
+}
+
+.shyan h1 {
+    font-size: 30px;
+    background-color: #B9FF66;
+    padding: 5px 10px;
+    /* border: 1px solid ; */
+}
+
+.atif {
+    display: flex;
+    padding-top: 50px;
+    border: 1px solid gray;
+    /* padding-right: 1000px; */
+    margin-top: 80px;
+    width: 50%;
+    border-radius: 35px;
+    padding-left: 30px;
+    background-color: #F3F3F3;
+    box-shadow: 0 4px 0 black;
+}
+
+.start-content h1 {
+    background-color: #B9FF66;
+}
+
+.button span {
+    background-color: black;
+    color: #B9FF66;
+    border-radius: 50%;
+}
+
+.button {
+    display: flex;
+    gap: 20px;
+    padding-top: 169px;
+    padding-bottom: 50px;
+    /* padding-left: 30px; */
+}
+
+.button button {
+    border: none;
+}
+
+.end-content {
+    padding-top: 50px;
+    padding-left: 55px;
+}
+
+.end-content img {
+    object-fit: cover;
+}
+
+.Yaqoob {
+    display: flex;
+    gap: 40px;
+}
+
+.Yaqoob .atif:last-child h1 {
+    background-color: white;
+}
+
+.ahmed {
+    display: flex;
+    padding-top: 50px;
+    border: 1px solid #191A23;
+    /* padding-right: 1000px; */
+    margin-top: 80px;
+    width: 35%;
+    border-radius: 35px;
+    padding-left: 30px;
+    background-color: #191A23;
+}
+
+.ahmed h1 {
+    background-color: white;
+}
+
+.ahmed button {
+    background-color: #191A23;
+    color: white;
+}
+
+.ahmed .button span {
+    background-color: white;
+    color: #191A23;
+}
+
+.pakistan {
+    display: flex;
+}
+
+.pakistan .shakir .sohail {
+    display: flex;
+}
+
+.atifs {
+    /* display: flex; */
+    /* padding-top: 50px; */
+    /* border: 1px solid gray; */
+    /* padding-right: 1000px; */
+    /* margin-top: 80px; */
+    /* width: 35%; */
+    /* border-radius: 35px; */
+    /* padding-left: 30px; */
+    background-color: #191A23;
+}
+
+.atifs h1 {
+    background-color: white;
+}
+
+/* .atif .start-content button{
+    background-color:#191A23;
+} */
+.starts-content button {
+    /* background-color: #191A23; */
+    /* color: white; */
+}
+
+.buttons span {
+    background-color: white;
+    color: #000;
+    ;
+    border-radius: 50%;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+    padding-top: 169px;
+    padding-bottom: 50px;
+    /* padding-left: 30px; */
+}
+
+.buttons button {
+    border: none;
+}
+
+.startss-content h1 {
+    background-color: #B9FF66;
+}
+
+.atifss {
+    /* display: flex;
+    padding-top: 50px;
+    border: 1px solid gray; */
+    /* padding-right: 1000px; */
+    /* margin-top: 80px;
+    width: 35%;
+    border-radius: 35px;
+    padding-left: 30px; */
+    background-color: #F3F3F3;
+}
+
+.atifse {
+    /* display: flex;
+    padding-top: 50px;
+    border: 1px solid gray; */
+    /* padding-right: 1000px; */
+    /* margin-top: 80px;
+    width: 35%;
+    border-radius: 35px;
+    padding-left: 30px; */
+    background-color: #B9FF66;
+}
+
+.startse-content h1 {
+    background-color: white;
+}
+
+.buttonse span {
+    background-color: #191A23;
+    color: #B9FF66;
+    border-radius: 50%;
+}
+
+.buttonse {
+    display: flex;
+    gap: 20px;
+    padding-top: 169px;
+    padding-bottom: 50px;
+    /* padding-left: 30px; */
+}
+
+.buttonse button {
+    color: black;
+    border: none;
+    background-color: #B9FF66;
+}
+
+.atifer {
+    display: flex;
+    padding-top: 50px;
+    border: 1px solid gray;
+    /* padding-right: 1000px; */
+    margin-top: 80px;
+    width: 35%;
+    border-radius: 35px;
+    padding-left: 30px;
+    background-color: #191A23;
+}
+
+.startrr-content h1 {
+    background-color: #B9FF66;
+}
+
+.buttontr span {
+    background-color: white;
+    color: #191A23;
+    border-radius: 50%;
+}
+
+.buttontr {
+    display: flex;
+    gap: 20px;
+    padding-top: 169px;
+    padding-bottom: 50px;
+    /* padding-left: 30px; */
+}
+
+.buttontr button {
+    border: none;
+    color: white;
+    background-color: #191A23;
+}
+
+.koko-content {
+    display: flex;
+    padding: 30px 0;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid grey;
+    border-radius: 38px;
+    margin-top: 100px;
+    /* margin-right: 450px; */
+    background-color: #F3F3F3;
+}
+
+.koko-content .patlo-content h3 {
+    font-size: 30px;
+    padding-left: 50px;
+}
+
+.patlo-content p {
+    color: gray;
+    padding-top: 25px;
+    padding-left: 50px;
+}
+
+.patlo-content button {
+    padding: 20px 35px;
+    background-color: #191A23;
+    color: white;
+    margin-top: 25px;
+    margin-left: 50px;
+    /* padding-top: 60px; */
+}
+
+.turke .chaina {
+    display: flex;
+    gap: 40px;
+    padding-top: 140px;
+    align-items: center;
+}
+
+.turke .chaina h2 {
+    font-size: 40px;
+    background-color: #B9FF66;
+}
+
+.turke .chaina p {
+    color: gray;
+}
+
+.soon .father {
+    display: flex;
+    height: 250px;
+    align-items: center;
+    background-color: #000;
+    color: white;
+    gap: 30px;
+    /* margin-right: 500px; */
+    border-radius: 25px;
+    margin-top: 80px;
+    /* border-right: 1px solid black; */
+}
+
+.father .pata {
+    border-right: 1px solid white;
+    /* display: flex; */
+    gap: 64px;
+    padding-left: 40px;
+    width: 30%;
+}
+
+.pa-button {
+    background-color: transparent;
+    border: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 10px;
+    color: #B9FF66;
+}
+
+.pa-button button {
+    background-color: transparent;
+    border: 0;
+    color: #B9FF66;
+}
+
+.father .sala {
+    border-right: 1px solid white;
+    width: 30%;
+}
+
+.heading .duet {
+    display: flex;
+    gap: 40px;
+    padding-top: 140px;
+    align-items: center;
+}
+
+.heading .duet h2 {
+    font-size: 35px;
+    background-color: #B9FF66;
+}
+
+.heading .duet p {
+    color: #000;
+}
+
+.ten .one {
+
+    /* padding-top: 80px; */
+    border: 1px solid green;
+    border-radius: 25px;
+    /* margin-right: 900px; */
+    margin-top: 80px;
+    padding: 20px 30px;
+    background-color: #B9FF66;
+    box-shadow: 0 4px 0 black;
+    border-bottom: 1px solid black;
+}
+
+.on2 {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    /* justify-content: space-around; */
+    align-items: center;
+    border-bottom: 1px solid #191A23;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+}
+
+.ten .one img {
+    border: 1px solid black;
+    border-radius: 50%;
+    background-color: white;
+    padding: 20px 15px;
+    /* margin-bottom: 100px; */
+}
+
+
+.ten .one h1 {
+    font-size: 60px;
+}
+
+.ten .one-card {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 25px;
+    /* margin-right: 900px; */
+    margin-top: 30px;
+    box-shadow: 0 4px 0 black;
+    padding: 20px 30px;
+    background-color: #F3F3F3;
+    border-bottom: 1px solid black
+}
+
+.ten .one-card img {
+    border: 1px solid black;
+    border-radius: 50%;
+    background-color: white;
+    padding: 20px 15px;
+}
+
+
+.on2 div {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.one-card div {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.ten .one-card h1 {
+    font-size: 60px;
+}
+
+.atif h1 {
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.white h1 {
+    background-color: white;
+    display: inline-block;
+}
+
+.green h1 {
+    background-color: #B9FF66 !important;
+}
+
+.chota-img {
+    position: absolute;
+    right: -96px;
+}
+
+.chota-img img {
+    width: 90%;
+}
+.door .salman{
+    display: flex;
+    padding-top: 140px;
+    gap: 47px;
+    align-items: center;
+}
+.salman h1{
+    background-color: #B9FF66;
+    padding: 5px;
+}
+/* .picked .smoker{
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+    gap: 20px;
+}
+.picked .smoker p{
+    padding-top: 60px;
+}
+.two div {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.two div p{
+    padding-top: 60px;
+    padding-left: 15px;
+}
+.smokers{
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    /* justify-content: space-around; */
+    /* align-items: center;
+}
+.picked .linkdin{
+    /* padding-bottom: 60px */
+    /* margin-left: 230px;
+    /* margin-bottom: 50px; */
+/* }
+/* .picked .linkdin img{
+    /* margin-bottom: 50px; */
+    /* padding-bottom: 50px;
+/* }
+.picked{
+    border: 1px solid black;
+    border-radius: 46px;
+    width: 25%;
+    padding-left: 35px;
+    padding-top: 40px;
+    padding-right: 35px;
+    padding-bottom: 40px;
+}
+.picked p{
+    padding-left: 30px;
+} */ 
+.teamSection{
+    padding-top: 80px;
+}
+.teamSection .manycontanier{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+}
+.teamSection .teamcard{
+    padding: 40px 35px;
+    border: 1px solid #191A23;
+    box-shadow: 0px 4px 0px #191A23;
+    border-radius: 45px;
+}
+.teamcard .topsec{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 28px;
+    border-bottom: 1px solid black;
+}
+.topsec .promax{
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+}
+.promax h4{
+    font-size: 20px;
+}
+.promax p{
+    font-size: 18px;
+}
+.teamcard .botomsec{
+    padding-top: 28px;
+}
+.teamcard .botomsec p{
+    font-size: 18px;
+}
+.linked img{
+    background-color: #191A23;
+    border: 1px solid #191A23;
+    border-radius: 45%;
+    padding: 5px;
+}
+.main-div{
+    margin-top: 80px;
+    border: 1px solid #191A23;
+    border-radius: 45px;
+    background-color: #191A23;
+}
+.main-div .child img{
+    padding-left: 20%;
+    padding-top: 84px;
+    padding-bottom: 84px;
+}
+.data .team-content{
+    display: flex;
+    align-items: center;
+    /* padding-top: 208; */
+    margin-top: 208px;
+    gap: 20px;
+}
+.data .team-content h2{
+    font-size: 30px;
+    border: 1px solid #B9FF66;
+    padding: 5px;
+    background-color: #B9FF66;
+    border-radius: 5px;
+}
+.bags{
+    padding-top: 40px;
+    padding-left: 900px;
+}
+.bags button{
+    padding: 20px 76px;
+    border-radius: 15px;
+    background-color: #191A23;
+    color: white;
+}
+.tera .Toote-dil{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding-top: 140px;
+}
+.tera .Toote-dil h2{
+    background-color: #B9FF66;
+    font-size: 30px;
+    border-radius: 5px;
+    padding: 5px;
+
+}
+.raam{
+    display: flex;
+    margin-top: 40px;
+    border: 1px solid #F3F3F3;
+    background-color: #F3F3F3;
+    width: 100%;
+    border-radius: 45px;
+    justify-content: space-between;
+}
+.raam .ulta{
+    padding-left: 100px;
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
+.raam button{
+    margin-top: 40px;
+    padding: 10px 90px;
+    background-color: #191A23;
+    color: white;
+    border-radius: 8px;
+}
+.raam input{
+    padding: 10px 60px;
+    border-radius: 10px;
+}
+.raam .seda img{
+    width: 70%;
+    padding-top: 50px;
+    padding-left: 470px;
+}
+.seda{
+    overflow: hidden;
+}
+ .apple{
+     border: 1ps solid #191A23;
+    background-color: #191A23;
+    padding: 60px;
+    margin-top: 140px;
+    /* border-bottom: 1px solid white; */
+    border-radius: 45px; 
+} 
+.fruit {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 70px;
+}
+.apple .chacha h4{
+    border: 1px solid #B9FF66;
+     width: 30%;
+    background-color: #B9FF66;
+    border-radius: 5px;
+    padding: 5px;
+}
+.apple .chacha p{
+    color: white;
+    padding: 7px;
+}
+.logos {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 10px;
+
+}
+.links ul {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.links li {
+    list-style: none;
+    transition: all 0.1s ease-in-out;
+}
+.link :hover{
+    color: #B9FF66;
+}
+.link  a:hover{
+    color: #B9FF66;
+    transform: scale(2);
+
+}
+
+.links a {
+    /* text-decoration: none; */
+    color: white;
+
+}
+.deps img{
+    padding: 10px;
+}
+.deps .twitter{
+    border: 1px solid white;
+    border-radius: 50%;
+    background-color: white;
+}
+.fruit .deps{
+    display: flex;
+    align-items: center;
+}
+.apple .lala input{
+    width: 200px;
+    height: 40px;
+    border: 1px solid white;
+    background-color: #191A23;
+    border-radius: 14px;
+}
+.apple .lala ::placeholder{
+    padding-left: 20px;
+    color: white;
+}
+.apple .lala button{
+    padding: 10px 25px;
+    background-color: #B9FF66;
+    border-radius: 14px;
+    border: 1px solid #B9FF66;
+    margin-left: 10px;
+}
+.apple .lala{
+    padding-top: 58px;
+    margin-right: 101px;
+    padding-right: 40px;
+    padding-left: 40px;
+    padding-bottom: 58px;
+    /* display: flex; */
+    /* gap: 10px; */
+    border: 1px solid #292A32;
+    border-radius: 5px;
+}
+.apple .laptop{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid white;
+    padding-bottom: 50px;
+}
+.necha ul{
+    list-style: none;
+}
+.necha a{
+    color: white;
+}
+.necha p{
+    color: white;
+}
+ .toper .necha{
+    padding-top: 50px;
+    display: flex;
+    gap: 40px;
+}
